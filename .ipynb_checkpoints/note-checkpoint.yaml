@@ -1,0 +1,11 @@
+1. Variable Identification 
+2. Univariate Analysis 
+3. Bivariate Analysis 
+4. Outlier Treatment 
+5. Missing value treatment-- Mean, median, Mode
+Missing categorical variable ---ode strategy or KNN when we train categorical data to machine to build ML model 
+The model won't understand categorical data.
+
+
+We will implement imputation technique, encoding m technique transformer 
+one hot encoder == dummy variable & lablencoder 

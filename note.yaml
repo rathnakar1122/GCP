@@ -1,0 +1,74 @@
+1. Variable Identification 
+2. Univariate Analysis 
+3. Bivariate Analysis 
+4. Outlier Treatment 
+5. Missing value treatment-- Mean, median, Mode
+Missing categorical variable ---ode strategy or KNN when we train categorical data to machine to build ML model 
+The model won't understand categorical data.
+
+
+We will implement imputation technique, encoding m technique transformer 
+one hot encoder == dummy variable & lablencoder 
+
+
+
+Stastucs for Machine Learning :
+  . Machine Learning
+  . Regretion -- regression Algorithm 
+  * Classifincation --> Classification Algorithm 
+  * Clustering --> Clustering Algorithm 
+
+when we apply thi algo & why stas is importent for ML:
+ we have dependent variable :
+
+ when ever we apply machine learning moderl to the Dataset:
+  Model Predict some values to test machine learning mdoel 
+  we need to know some statis tical technologies 
+
+Regression Model --( performaance measure of regression models are ):
+   R2 
+   Asjusted R2 
+   MAE ( Mean absolute Error )
+   MASE( Mean squared Error )
+   RMSE ( Root mean square error )
+
+Clustering Model ( performance measure of classificaion Model):
+ silhoutte Score 
+
+
+Describtive Stat:
+  .describe -- Mean , mode, medium , mix, min
+
+inferntial Stats:
+  probablity, distribution, 
+
+
+when you roll a dice what is the prob of getting outcome 1 -- 1/6:
+when you rolla dice what is prob of getting outcme 2 --1/6:
+
+Team distribution born from probability :
+term distributionborn from probablity:
+Book the flight:
+Book the train :
+
+
+How to see the probability -- Distribution : uniform Distribution :
+
+
+Dice has How many Sides : 
+  Possibility: 6 * 6  = 36 
+  when we roll 2 dies what is the probability of getting 1: 50% of chances 
+
+
+  when we roll 1 die -- Uniform Distribution :
+we we roll 2 die -- Normal distribution :  2nd name called gausion Distribution -- bell curve == 0 Symmetic Data
+
+Skewness :
+  Skewness concept in statistic tell us where the data stay either it left , right , center:
+
+  +ve skew == Mean > mediam & mode ( Data stay in left side) :
+  Here the Data stay's in Outlier :
+0 skew == Mean == mediam == mode ( data -- center | no outlier) 
+
+
+

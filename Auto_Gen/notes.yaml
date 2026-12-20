@@ -1,0 +1,45 @@
+AutoGen is multiple Agenet Framework:
+Beacuse it has mutiple task for multiple task father hired multiple agents:
+  Givr RIght task to right Agent.
+
+At a time 3 agents can work:
+
+Agenet has memory:
+Agenct can intergrate to tool:
+Agent can communicates to user or agent throug messages:
+
+
+Agent how the agents are comminicated to the DAD or NOt:
+  Status --> Delay ---> completion --> help
+
+Agent also Need tool's :  
+  tools may be webSearch --> APIS --> Databases , ---> Python --> files --> RAG ---> or Business Systems.
+
+Clear Roless Prevent Confusion:
+  Agenet has to be redefine 
+
+What if something Goes wrong:
+  Human in the Loop menas , while agent complete the task
+  that time human decides the next action.
+
+what should Understand:
+  1. A Big goal can be divided into smaller tasks 
+  2. Each agent should have a clear role.
+  3. Agents neds tools and automation 
+  4. Independdent agents can woork concurrently 
+  5. Agenet communicates through messages
+  6. Humans handle Importent Exceptios -- Human in the Loop
+  7. The workflow needs a stop Condition ---> Termincation condition - When Does the workflow stop.
+  9. Compplete Autogen workship.
+  10. Auto Gen concepts.
+  
+
+  1. Agent has memory 
+  2. Agent can integrate to tool 
+  3.Agents can communites to user or agent through messages
+  4. Human in the Loop.
+  5. Agent mmust need to have stop condition.
+
+1. Agenets -- who will do the work:
+  Each agent gets a role, Responcibility, instructions and capabilities.
+

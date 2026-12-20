@@ -1,0 +1,82 @@
+strcutre Data == Label Data == supervised Learning :
+  excel file , csv file 
+  structure data must be stone in some databse that is called 
+  SQL DB == Structure DB === Relational DB 
+
+
+Unstrcture Data === unlable Data == Unsupervised Learning :
+  imagie , text, audio,  Video 
+  Unstructure Data stoe in 
+  NO SQL DB == Un structure DB === Non- relational DB 
+
+
+  data which collect from eviromnent that is called == reinforcement Learning
+
+table -- Collections of rows & columns :
+
+
+we can also :
+
+what DBMS:
+  Database management system: software application
+    Create or modify and delate Database.
+
+Database is a container : where to store the data 
+    
+what is DAta:
+
+what is Vector Database:
+  unstrcure Data will convert to Vector:
+
+no Sql DB:
+  key value DB -- reddis DB & Amazon Dynamo DB
+  document DB -- Typicallys using formats JSON and BSON 
+  Graph DB 
+  wide COlumn DB 
+  Search Engine DB 
+  time Series DB
+
+
+SQL DB vs NO SQL DV vs VECTOR DB vs CLOUD DB :
+
+SQL cammand's :
+
+Data defination Language : 
+  1. Create 
+  2. Alter 
+  3. Drop 
+  4 Truncate 
+  5. Rname 
+
+
+Data Manipulation Language :
+  1. Select 
+  2. insert 
+  3. Update 
+  4. Delete 
+
+
+Data Control Language :
+  1. Grant 
+  2. Revoke 
+
+4. Transaction COntrol Language : 
+  1. COmmit
+  2. Roll back 
+  3. Save Point 
+
+5. Constraints :
+  1. Primary Key 
+  2. Foreign key 
+  3. Check 
+  4. unique 
+  5. default 
+
+
+
+1. How to extarct the data from Database: 
+  As Any Database in the Organization,
+  what ever DB they has you access it to in your project you have access to DB.
+  Client had a business and every Business had a attribute it in the form of columns.
+
+

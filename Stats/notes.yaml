@@ -1,0 +1,67 @@
+Graphical representation:
+  SSE == actual - predicted ** 2 
+  SSR == Predicted - avg Point ** 2
+  SST == SSE + SSR
+
+  MAE -- Mean abosolute Error
+  SSE = sum of squred Error 
+
+R2 = 1 - SSR/SST:
+  Machine Learning Regression Models after we build the model we need to check
+
+Performance measure of regression Model is R2 & adjusted R2:
+Range of R2 & adjusted R2 is 0 -1 
+ML regression model score betweeen 0 - 1 then best model | R2 > adjusted R2
+
+
+
+ANOVA = SSR , SST, SSE 
+
+r2 & adjusted R = 1 - SSR/SST 
+
+range of R2 & adjusted R2 == 0-1 & R2 > adjusted R2:
+
+
+Machine Learning:
+  Regression - DV is continues | supervised 
+  Classification - DV is binary | supervised 
+  Clustering - no DV -- clustering (grouping)
+
+Banking domain - every record is customer:
+
+Machine Learning :
+  Machine Learning , Human Learning 
+  ( Train the brain using letter )
+
+Machien are become Interigence: 
+  that's why we called it as AI 
+Machine are become intelligence why we called as AI:
+
+
+Model writings:
+  machine Learnig model
+  Traditional Model
+
+===============:
+ML workflow or ML PIPELINE:
+================:
+
+1. we have Dataset | Excel sheet :
+2. Need to understand attribute | then only knew my business:
+3. Data CLeaning (reg expre, cleanit,?, Null value):
+  4.Find out right independent variable & ndependent variable
+  5.X -- x - train & x - test 
+  6. y - y train & y - test 
+  7. slpit percentage is always consider 70-3-| 80-20| 75-25
+  8. y is independent 
+
+
+Any Dataset you found:
+  1. Business 
+  2, Dependent variable 
+  3. Relavant independent variable 
+  4. Divid the Data Xtrain, xtest, ytreain , ytest 
+  5. train data first x - train.
+
+Machine Learning Data Processing Pipeline:
+  
