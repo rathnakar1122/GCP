@@ -3,3 +3,6 @@
 
 # Over GitHub 100 MB file limit
 archive/rating.csv
+
+# Python virtual environment
+.venv/

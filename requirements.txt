@@ -1,0 +1,56 @@
+# AI, agentic and PySpark environment (Python 3.12, Java 17)
+
+# Agent frameworks
+autogen-agentchat
+autogen-ext[openai]
+langchain
+langchain-community
+langchain-openai
+langchain-google-genai
+langchain-ollama
+langgraph
+crewai
+mcp
+
+# LLM providers
+openai
+anthropic
+google-genai
+ollama
+
+# RAG: embeddings, vector stores, documents
+sentence-transformers
+chromadb
+faiss-cpu
+pypdf
+PyPDF2
+python-docx
+beautifulsoup4
+
+# Machine learning and deep learning
+torch
+transformers
+datasets
+scikit-learn
+xgboost
+
+# PySpark and data
+pyspark>=4.0
+findspark
+pandas<3  # PySpark does not fully support pandas 3 yet
+numpy
+pyarrow
+matplotlib
+seaborn
+openpyxl
+
+# Apps, APIs and notebooks
+streamlit
+gradio
+flask
+fastapi
+uvicorn
+jupyterlab
+ipykernel
+python-dotenv
+requests
