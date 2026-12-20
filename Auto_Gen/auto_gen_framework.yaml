@@ -1,0 +1,21 @@
+title: "AutoGen Architecture — Notes"
+
+notes:
+  - "GPT-4 is the LLM used by the Assistant Agent."
+  - "AutoGen is a framework for building multi-agent applications."
+  - "Human User interacts with the UserProxyAgent."
+  - "UserProxyAgent acts as an interface between the Human User and the Assistant Agent."
+  - "Assistant Agent uses GPT-4 to understand requests, reason, and generate responses."
+  - "Group Chat manages communication between multiple agents."
+  - "Messages are exchanged between the agents through the Group Chat."
+
+architecture:
+  flow: "Human User → UserProxyAgent → Assistant Agent → Group Chat → Message"
+
+key_components:
+  - "Human User"
+  - "UserProxyAgent"
+  - "Assistant Agent"
+  - "GPT-4"
+  - "Group Chat"
+  - "Message"
