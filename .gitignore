@@ -6,3 +6,7 @@ archive/rating.csv
 
 # Python virtual environment
 .venv/
+
+# Personal documents - never commit
+capgemini payslips/
+experince letters/
