@@ -10,3 +10,6 @@ archive/rating.csv
 # Personal documents - never commit
 capgemini payslips/
 experince letters/
+
+# Jupyter auto-save checkpoints
+.ipynb_checkpoints/
